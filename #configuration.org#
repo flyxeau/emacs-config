@@ -1,0 +1,154 @@
+#+title: Emacs configuration as Org file
+#+author: Axel DRELON
+#+email: contact@flyxo.pro
+#+language: en
+#+property: header-args :results none
+#+OPTIONS: toc:t
+
+#+BEGIN_SRC emacs-lisp
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+(add-to-list 'package-archives '("nongnu" . "https://elpa.nongnu.org/nongnu/") t)
+(unless (fboundp 'package-activate-all) (package-initialize))
+#+END_SRC
+
+#+BEGIN_SRC emacs-lisp
+(when (not (package-installed-p 'use-package))
+  (package-refresh-contents)
+  (package-install 'use-package))
+#+END_SRC
+
+#+BEGIN_SRC emacs-lisp
+(require 'use-package-ensure)
+(setq use-package-always-ensure t)
+#+END_SRC
+
+#+BEGIN_SRC emacs-lisp
+;; (use-package auto-package-update
+;;   :config
+;;   (setq auto-package-update-delete-old-versions t)
+;;   (setq auto-package-update-hide-results t)
+;;   (auto-package-update-maybe))
+#+END_SRC
+
+#+begin_src emacs-lisp
+(use-package auto-compile
+  :config 
+  (auto-compile-on-load-mode)
+  (setq load-prefer-newer t)
+  )
+#+end_src
+
+#+begin_src emacs-lisp
+(use-package pkg-info)
+#+end_src
+
+#+BEGIN_SRC emacs-lisp
+(use-package better-defaults
+  :config
+  (menu-bar-mode t)
+  (setq ido-enable-flex-matching t)
+  (setq ido-everywhere t)
+  )
+#+END_SRC
+
+#+begin_src emacs-lisp
+(fset 'yes-or-no-p 'y-or-n-p)
+#+end_src
+
+#+begin_src emacs-lisp
+(save-place-mode 1)
+#+end_src
+
+#+begin_src emacs-lisp
+(setq use-dialog-box nil)
+#+end_src
+
+#+begin_src emacs-lisp
+(when (eq system-type 'darwin)
+  (setq mac-right-option-modifier nil))
+#+end_src
+
+#+begin_src emacs-lisp
+(save-place-mode t)
+#+end_src
+
+#+begin_src emacs-lisp
+(global-font-lock-mode t)
+(setq font-lock-maximum-decoration t)
+#+end_src
+
+(global-auto-revert-mode t)
+;; kept for future use, I think I do not want that
+;;  (setq global-auto-revert-non-file-buffers nil)
+#+end_src
+
+#+begin_src emacs-lisp
+;; Time stamping
+(setq  time-stamp-active t          ; do enable time-stamps
+       time-stamp-line-limit 70     ; check first 70 buffer lines for Time-stamp:
+       time-stamp-format "%Y-%02m-%02d %02H:%02M:%02S (%u)") ; date format
+(add-hook 'write-file-hooks 'time-stamp)
+#+end_src
+
+#+begin_src emacs-lisp
+(use-package exec-path-from-shell
+  :custom
+  (shell-file-name "/bin/zsh")
+  (exec-path-from-shell-variables '("PATH" "MANPATH" "PKG_CONFIG_PATH")
+                                  :init
+                                  (if (string-equal system-type "darwin")
+                                      (exec-path-from-shell-initialize)))
+  )
+#+end_src
+
+
+#+BEGIN_SRC emacs-lisp
+(setq inhibit-startup-screen t)
+(global-hl-line-mode t)
+(global-display-line-numbers-mode)
+(show-paren-mode t)
+(setq-default frame-title-format (list "%65b %f"))
+(setq-default icon-title-format (list "%b"))
+#+END_SRC
+
+#+begin_src elisp
+  (load-theme 'afternoon t)
+#+end_src
+
+#+begin_src elisp
+  (vertico-mode 1)
+  (marginalia-mode 1)
+  (electric-pair-mode 1)
+#+end_src
+
+#+begin_src elisp
+  (global-set-key (kbd "C-<tab>") 'other-window)
+#+end_src
+
+#+begin_src elisp
+  (use-package vterm-toggle
+  :ensure t
+  :bind (("<C-return>" . vterm-toggle)      ;; Ouvre le terminal depuis n'importe où
+         :map vterm-mode-ap
+         ("<C-return>" . vterm-toggle))     ;; Ferme le terminal quand tu es dedans
+  :config
+  ;; Configuration de l'affichage en bas (30% de hauteur)
+  (setq vterm-toggle-scope 'project)
+  (add-to-list 'display-buffer-alist
+               '((lambda (buffer-or-name _)
+                   (let ((buffer (get-buffer buffer-or-name)))
+                     (with-current-buffer buffer
+                       (or (equal major-mode 'vterm-mode)
+                           (string-prefix-p vterm-buffer-name (buffer-name buffer))))))
+                 (display-buffer-reuse-window display-buffer-at-bottom)
+                 (window-height . 0.3))))
+#+end_src
+
+#+begin_src
+  (require 'org)
+  (define-key global-map "\C-cl" 'org-store-link)
+  (define-key global-map "\C-ca" 'org-agenda)
+  (setq org-log-done t)
+#+end_src
+

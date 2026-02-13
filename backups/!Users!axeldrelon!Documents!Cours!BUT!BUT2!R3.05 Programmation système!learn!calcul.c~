@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int maint()
+{
+  int nb1;
+  int nb2;
+  int resultat;
+  printf("NB1 ?\n");
+  scanf("%d", nb1);
+  printf("NB2 ?\n");
+  scanf("%d",nb2);
+  resultat = nb1 + nb2;
+  printf("Le résultat est %d\n",resultat);
+}

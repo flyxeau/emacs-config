@@ -1,0 +1,93 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/SAE/" . "g-drelon-demory-novak/")
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/" . "learn/")
+ ("/Users/axeldrelon/Documents/Perso /" . "org/")
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/src/main/" . "java/")
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/src/" . "main/")
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/" . "src/")
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/" . "TP5/")
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/" . "SAE/")
+ ("/Users/axeldrelon/Documents/Cours/BUT/" . "BUT2/")
+ ("/Users/axeldrelon/Documents/Cours/" . "BUT/")
+ ("/Users/axeldrelon/Documents/" . "Cours/")
+ ("/Users/axeldrelon/" . "Documents/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/Users/axeldrelon/Documents/Cours/BUT/BUT2/SAE/g-drelon-demory-novak/"
+ "/Users/axeldrelon/Documents/"
+ "/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/learn/"
+ "/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/TP3 /"
+ "/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/TP2/"
+ "/Users/axeldrelon/Documents/Perso /org/"
+ "/Users/axeldrelon/.emacs.d/"
+ "/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/src/main/java/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ "TP5-complet.org"
+ "TP4-complet.org"
+ "mcdo.c"
+ "calcul.c"
+ "exercice.c"
+ "cours.org"
+ "ls.c"
+ "meta.c"
+ "desarchiver.c"
+ "#test.org#"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/SAE/g-drelon-demory-novak/" (26980 61893 0 0) "TP2-complet.org" ".vscode/" ".git/" "TP4-complet.html" "TP4-complet.org" "TP1-complet.org" "README.md" "TP3-complet.org" "TP5-complet.org" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/SAE/" (26980 61893 0 0) "g-drelon-demory-novak/" ".DS_Store" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/" (26980 61893 0 0) "R3.02 Dev efficace/" "BDD/" "R3.04 Qualité de dev/" "final/" "Web Backend/" "Mini-Projet/" "R3.05 Programmation système/" "G1_SAE3.3/" "Architechture Réseau/" ".DS_Store" "SAE/" "Révision /" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/" (26980 61893 0 0) "BUT1/" "BUT2/" ".DS_Store" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/" (26980 61893 0 0) "test tempo /" "BUT/" "Justificatifs/" "Lycée/" ".DS_Store" "sebalmighty.github.io/" "../" "./")
+
+ ("/Users/axeldrelon/Documents/" (26980 61893 0 0) "Capture d’écran 2025-10-13 à 17.30.15.png" "s.pdf" "iban_M_AXEL_DRELON_00020520401.pdf" "Perso /" "Blackmagic Design/" "CDROM Des Bases de données à l'Internet/" "test.rvm" ".localized" "Pro/" "create_acc - BC -.rar" "Présentation Equinix.pptx" ".DS_Store" "Cours/" "../" "./")
+
+ ("/Users/axeldrelon/" (26982 6619 96110 943000) ".zsh_sessions/" "eats.py" ".antigravity/" ".gitconfig" ".cache/" "eats" "Downloads/" ".Xauthority" ".m2/" ".vscode/" ".anydesk/" "Documents/" ".parsec/" ".npm/" ".Trash/" "Applications/" "Movies/" ".ssh/" "Monero/" "Public/" "DataGripProjects/" ".emacs.d/" ".oracle_jre_usage/" "Library/" "Desktop/" ".zsh_history" ".openjfx/" ".zprofile" ".litecoin/" "Pictures/" ".psql_history" ".local/" ".zshrc" ".shared-ringdb/" ".wget-hsts" ".CFUserTextEncoding" ".DS_Store" "course/" ".gemini/" ".docker/" ".cursor/" "Music/" ".junie/" ".config/" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Pro/" (26971 56184 0 0) "DRELON portraits iut info-321.jpg" "spamhaus liste.txt" "nxos.9.2.4.bin" "Suivi _ UPS - France.pdf" "Sites/" "Virtuo/" "nxos.10.1.2.bin" "Auto Entreprise /" ".DS_Store" "VProxy/" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/learn/" (26927 59164 0 0) "mcdo.c" "exercice.c" "calcul.c" "#cours.org#" "exercice" "mcdo" "calcul" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/" (26927 59164 0 0) "TP1/" ".vscode/" "TP3 /" "TP2/" ".DS_Store" "learn/" "cours" "tp-03.html" "tp04.tar.gz" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.04 Qualité de dev/" (26907 23040 0 0) "isola/" "tp1-patrons-conception/" "TP7/" "mvc-equipe-pixelart/" "tp2/" "TP4/" ".DS_Store" "TP7.zip" "../" "./")
+
+ ("/Users/axeldrelon/.emacs.d/" (26927 4124 827277 693000) ".lsp-session-v1" "#init.el#" "backups/" ".cache/" "elpa/" "recentf" "history" "init.el" "url/" "auto-save-list/" "#configuration.org#" "custom.el" "configuration.el" "transient/" "places" "configuration.org" "ido.last" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/TP3 /" (26926 64748 0 0) "feur" "#ls.c#" "ls" "meta.c" "feurfolder/" "ls.c" "#meta.c#" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Perso /org/" (26925 41099 0 0) "test.org" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.05 Programmation système/TP2/" (26925 41103 394461 386000) "ow.jpg" "rainbow.jpg" "pew.jpg" "fichiers_textes.arch" "desarchiver.c" "airplane.jpg" "desarchiver" "fichiers_binaires.arch" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Perso /" (26925 40878 0 0) "Save MacOS/" "Bidouille/" "Recrutement/" "Photos/" "Documents justificatifs/" "Voiture/" "Dev/" "Linux/" "Cours Alexa/" "Procreate/" "ssh-key-2021-08-31.key" "Musique/" "CIC/" "ssh-public.pub" "ROMs/" "org/" ".DS_Store" "../" "./")
+
+ ("/Users/" (26890 64272 955679 416000) "Shared/" "axeldrelon/" ".localized" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/src/main/java/" (26908 30761 0 0) "notes.md" "BST.java" "BSTutils.java" "Acide.java" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/src/main/" (26908 30761 0 0) "java/" "resources/" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/src/" (26908 30761 0 0) "main/" "test/" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/TP5/" (26908 30789 0 0) "src/" ".idea/" ".mvn/" ".gitignore" "pom.xml" "target/" "../" "./")
+
+ ("/Users/axeldrelon/Documents/Cours/BUT/BUT2/R3.02 Dev efficace/" (26908 30789 0 0) "TP1/" "TP5/" "TP2/" "TP3/" "TP4/" "../" "./")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t
